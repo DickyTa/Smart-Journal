@@ -1,0 +1,26 @@
+*.class
+*.apk
+*.dex
+*.log
+build/
+.idea/*
+.gradle/
+local.properties
+*.iml
+libs/
+docs
+# IDEA/Android Studio Ignore exceptions
+!/.idea/vcs.xml
+!/.idea/misc.xml
+!/.idea/codeStyles/
+!/.idea/fileTemplates/
+!/.idea/copyright/
+!/.idea/inspectionProfiles/
+!/.idea/scopes/
+!/.idea/codeStyleSettings.xml
+!/.idea/compiler.xml
+/.idea/compiler.xml
+/.idea/misc.xml
+/.idea/vcs.xml
+/.idea/codeStyles/codeStyleConfig.xml
+/.idea/codeStyles/Project.xml
